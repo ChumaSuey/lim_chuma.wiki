@@ -7,4 +7,38 @@ Something to take into account, the secrets are in the first phase of the map, w
 
 In some sort of order, we have 8 secrets:
 
-Secret 1:
+Secret 1: Swim in the small water area to get the axe.
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/b969952c-a16b-4014-be38-9d754694b0c2)
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/6d824b32-33fd-4dbf-b063-d0d9c87b06e7)
+
+
+Secret 2: Hit the secret metal/tech wall to get the SSG
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/d859c19d-2fc3-4a23-9d16-9b64b1382867)
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/bddda506-c030-4a1a-88d5-1dcdbae1415c)
+
+Secret 3: Go back to the beginning and hit the 2 pillars that go up (the secret will be obtained after the secret, it's an LG)
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/2b0d1ac6-b795-4ea8-8ebf-ee91a9f74ffe)
+
+For reference we are going from Path 1 to Path 4.
+
+Path 1 - Yellow void room. (no weapon required for unlock)
+Path 2 - Pool room. (Weapon required for unlock
+Path 3 - Urban room (hotel)  (no weapon required for unlock)
+Path 4 - Bathroom (i mixed like 3-4 scenarios here it was supposed to be a train station kek) (ranged weapon required for unlock)
+
+Secret 4 : Chainsaw and armor shards hidden in a small void with a lift in the path of going through the yellow room, hole in the right side referencing the entrance.
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/89f9ccbb-879b-4031-bfb6-9fea0c146dde)
+
+Secret 5 : Break the glass deep in the pool of the Pool room.
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/014f6709-786a-4147-bf51-54c89230bc6d)
+
+
+
+
