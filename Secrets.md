@@ -31,13 +31,38 @@ Path 2 - Pool room. (Weapon required for unlock
 Path 3 - Urban room (hotel)  (no weapon required for unlock)
 Path 4 - Bathroom (i mixed like 3-4 scenarios here it was supposed to be a train station kek) (ranged weapon required for unlock)
 
-Secret 4 : Chainsaw and armor shards hidden in a small void with a lift in the path of going through the yellow room, hole in the right side referencing the entrance.
+Path 1 / Secret 4 : Chainsaw and armor shards hidden in a small void with a lift in the path of going through the yellow room, hole in the right side referencing the entrance.
 
 ![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/89f9ccbb-879b-4031-bfb6-9fea0c146dde)
 
-Secret 5 : Break the glass deep in the pool of the Pool room.
+Path 2 / Secret 5 : Break the glass deep in the pool of the Pool room.
 
 ![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/014f6709-786a-4147-bf51-54c89230bc6d)
+
+Path 3 has 2 secrets, a Secret and a Pre-secret.
+
+Path 3
+
+Secret 6 : Press the button to get a 10 second staircase activated and get the flying boots.
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/0193b3f7-4313-4a16-af04-2f8af94929bd)
+
+PRE-SECRET : Behind this button, press the other button to "unlock the trifecta for later"
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/2866e4ed-1d3d-45ba-bcab-bcdc960b4297)
+
+Path 4 / Secret 7: Shoot this to open a small door/hatch to a secret room.
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/536d9be0-d95d-4350-910e-7ef6fbd4334e)
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/7d7a1d62-9bc3-412c-9bea-1eaea3ef9797)
+
+
+Secret 8: When falling down to the climax, you should get the Trifecta enabled... it's recoverable if you stepped your foot wrong with the jump pad, but don't get too far away from the water area.
+
+![image](https://github.com/ChumaSuey/lim_chuma/assets/3680154/1ac1b879-9dd9-4460-9c13-2064e43c3931)
+
+
+
 
 
 
